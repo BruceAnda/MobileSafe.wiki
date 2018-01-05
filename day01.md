@@ -1,2 +1,5 @@
-一、创建项目
-二、开发闪屏页面
+# 一、创建项目
+1. 打开Android Studio
+2. Start A New Android Studio Project
+3. 一直下一步直到完成项目创建
+# 二、开发闪屏页面
