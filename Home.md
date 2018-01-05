@@ -6,7 +6,7 @@
 * 开发环境：Android Studio 3.0
 * 最低兼容版本：Android 4.1
 * 运行环境：Android终端设备
-# 项目内容
+# 开发流程
 * [day01](https://github.com/BruceAnda/MobileSafe/wiki/day01)
 * [day02](https://github.com/BruceAnda/MobileSafe/wiki/day02)
 * [day03](https://github.com/BruceAnda/MobileSafe/wiki/day03)
