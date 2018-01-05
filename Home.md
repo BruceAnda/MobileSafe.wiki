@@ -1,5 +1,11 @@
 # 手机卫士wiki
 # 项目介绍
+本项目是我练习Kotlin语法开发的项目。项目包含八个模块（手机防盗、通讯卫士、软件管理、进程管理、流量统计、手机杀毒、缓存清理、高级工具）。项目内容哦很丰富，是练手的好项目。
+# 开发环境
+* 系统环境：Mac
+* 开发环境：Android Studio 3.0
+* 最低兼容版本：Android 4.1
+* 运行环境：Android终端设备
 # 项目内容
 * [day01](https://github.com/BruceAnda/MobileSafe/wiki/day01)
 * [day02](https://github.com/BruceAnda/MobileSafe/wiki/day02)
